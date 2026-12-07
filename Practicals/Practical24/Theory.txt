@@ -1,0 +1,114 @@
+Aim: To develop and deploy a complete responsive college website using HTML5, CSS3, Bootstrap, and JavaScript, incorporating website testing, optimisation, and deployment techniques.
+
+1. Project Overview
+
+Develop a responsive college website for Chitkara University that provides information about courses, admissions, campus facilities, events, and student registration.
+
+2. Technologies Used
+
+* HTML5: Structure and content of webpages.
+* CSS3: Styling, animations, layouts, and responsiveness.
+* Bootstrap 5: Responsive grid system, navigation bar, cards, and buttons.
+* JavaScript: Interactive elements and form validation.
+* GitHub: Version control and repository management.
+* GitHub Pages: Website hosting and deployment.
+
+3. Website Development
+
+Step 1: Create Project Structure
+
+Create a project folder named college-website containing:
+
+* index.html
+* style.css
+* script.js
+* images/ folder
+
+Step 2: Develop HTML Structure
+
+Use HTML5 elements to create:
+
+1. Header with university name and logo.
+2. Navigation bar.
+3. Hero section with a welcome message.
+4. About Us section.
+5. Courses and departments section.
+6. Campus facilities section.
+7. Student registration form.
+8. Footer with contact information.
+
+Step 3: Apply CSS3 Styling
+
+Use CSS3 features such as:
+
+* Flexbox and Grid.
+* Background images and gradients.
+* Transitions and hover effects.
+* Media queries.
+* Custom fonts and colours.
+
+Step 4: Integrate Bootstrap
+
+Use Bootstrap components to implement:
+
+* Responsive navigation bar.
+* Grid-based layouts.
+* Cards for displaying courses.
+* Buttons and forms.
+* Responsive containers.
+
+Step 5: Add JavaScript Functionality
+
+Implement:
+
+* Form validation.
+* Interactive navigation.
+* Button click events.
+* Student registration confirmation.
+
+4. Testing and Validation
+
+Test the developed website using the following methods:
+
+1. Check HTML code using W3C HTML Validator.
+2. Validate CSS using W3C CSS Validator.
+3. Test navigation links and buttons.
+4. Check form validation.
+5. Test responsiveness on mobile, tablet, and desktop.
+6. Inspect errors using browser Developer Tools.
+
+5. Website Optimisation
+
+Perform the following optimisation techniques:
+
+* Compress images to reduce loading time.
+* Remove unnecessary CSS and JavaScript.
+* Use Bootstrap efficiently.
+* Add image alt attributes.
+* Use semantic HTML elements.
+* Minimise unnecessary HTTP requests.
+* Test website performance using Lighthouse.
+
+6. Deployment Using GitHub Pages
+
+1. Create a GitHub account.
+2. Create a public repository named college-website.
+3. Upload all project files.
+4. Open Settings → Pages.
+5. Select Deploy from a branch.
+6. Choose the main branch and /root folder.
+7. Click Save.
+8. Wait for successful deployment.
+9. Open the published website using the generated URL.
+
+Example URL:
+
+https://username.github.io/college-website/
+
+7. Expected Output
+
+A fully functional and responsive college website that displays properly on mobile phones, tablets, and desktop computers, with working navigation, interactive forms, and optimised content.
+
+8. Result
+
+Successfully developed a responsive college website using HTML5, CSS3, Bootstrap, and JavaScript. Tested and validated its functionality, optimised its performance, and deployed it successfully using GitHub Pages.

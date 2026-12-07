@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* Hero Section */
+
+.hero {
+    min-height: 450px;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200");
+
+    background-size: cover;
+    background-position: center;
+}
+
+/* Destination Cards */
+
+.card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+/* Booking Section */
+
+.booking-section {
+    background-color: #e9f2ff;
+}
+
+/* Buttons */
+
+.btn {
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+/* Footer */
+
+footer {
+    margin-top: 20px;
+}

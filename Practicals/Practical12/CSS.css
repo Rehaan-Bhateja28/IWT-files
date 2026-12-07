@@ -1,0 +1,64 @@
+/* Element Selector */
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightgray;
+    color: black;
+}
+
+/* ID Selector */
+#profile {
+    background-color: white;
+    padding: 20px;
+    border: 2px solid black;
+}
+
+/* Class Selector */
+.highlight {
+    color: green;
+    font-weight: bold;
+}
+
+/* Attribute Selector */
+a[target="_blank"] {
+    color: red;
+    text-decoration: none;
+}
+
+/* Combined Selector */
+.academic p {
+    font-size: 18px;
+    color: blue;
+}
+
+/* Element Selector */
+h1 {
+    text-align: center;
+    color: darkred;
+}
+
+/* Specificity Demonstration */
+p {
+    color: black;
+}
+
+.details {
+    color: blue;
+}
+
+#profile .details {
+    color: darkgreen;
+}
+
+/* Inheritance */
+main {
+    font-family: Georgia, serif;
+    line-height: 1.6;
+}
+
+/* Footer Styling */
+.footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Chitkara University Student Portal">
+    <meta name="author" content="Chitkara University">
+    <title>Chitkara University - Student Portal</title>
+    <link rel="icon" href="favicon.ico">
+</head>
+
+<body>
+
+    <a href="#main-content">Skip to Main Content</a>
+
+    <header>
+        <h1>Chitkara University</h1>
+        <p>Student Academic Portal</p>
+    </header>
+
+    <nav aria-label="Main Navigation">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#registration">Registration</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main id="main-content" tabindex="-1">
+
+        <section id="home">
+            <h2>Welcome to Chitkara University</h2>
+
+            <img src="utilities/chitkara.jpg" alt="Welcome banner representing Chitkara University" width = "400">
+
+            <p>
+                Welcome to the Chitkara University Student Portal.
+                Students can explore courses and register for programs.
+            </p>
+        </section>
+
+        <section id="courses">
+            <h2>Available Courses</h2>
+
+            <article>
+                <h3>Computer Science Engineering</h3>
+                <p>Learn programming, algorithms and computer technologies.</p>
+            </article>
+
+            <article>
+                <h3>Artificial Intelligence</h3>
+                <p>Explore machine learning and intelligent systems.</p>
+            </article>
+
+            <article>
+                <h3>Information Technology</h3>
+                <p>Study databases, networking and software development.</p>
+            </article>
+        </section>
+
+        <section id="registration">
+            <h2>Student Registration Form</h2>
+
+            <form action="#" method="post">
+
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your name" required>
+
+                <br><br>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email" required>
+
+                <br><br>
+
+                <label for="password">Password:</label>
+                <input type="password" id="password"
+                       name="password" minlength="8" required>
+
+                <br><br>
+
+                <label for="course">Select Course:</label>
+                <select id="course" name="course" required>
+                    <option value="">Choose a course</option>
+                    <option value="cse">Computer Science</option>
+                    <option value="ai">Artificial Intelligence</option>
+                    <option value="it">Information Technology</option>
+                </select>
+
+                <br><br>
+
+                <fieldset>
+                    <legend>Gender (Optional):</legend>
+
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">Male</label>
+
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label>
+
+                    <input type="radio" id="other" name="gender" value="other">
+                    <label for="other">Other</label>
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>Interests:</legend>
+
+                    <input type="checkbox" id="coding" name="interest" value="coding">
+                    <label for="coding">Coding</label>
+
+                    <input type="checkbox" id="sports" name="interest" value="sports">
+                    <label for="sports">Sports</label>
+
+                    <input type="checkbox" id="technology" name="interest" value="technology">
+                    <label for="technology">Technology</label>
+                </fieldset>
+
+                <br>
+
+                <label for="message">Additional Information:</label>
+                <br>
+                <textarea id="message" name="message" rows="4" cols="40"
+                          placeholder="Enter your message"></textarea>
+
+                <br><br>
+
+                <button type="submit">Register</button>
+                <button type="reset">Reset</button>
+
+            </form>
+
+            <p role="status" aria-live="polite">
+                Please fill in all required fields before submitting.
+            </p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+
+            <address>
+                Chitkara University, Rajpura, Punjab, India.
+                <br>
+                Email: info@chitkara.edu.in
+            </address>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Chitkara University. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

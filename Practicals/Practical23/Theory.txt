@@ -1,0 +1,58 @@
+Practical: Maintenance of a Deployed Website
+
+Aim: To perform maintenance of a deployed website by updating webpage content, fixing broken links, validating HTML and CSS, and checking accessibility and responsiveness.
+
+Procedure
+
+Step 1: Update Webpage Content
+
+1. Open the GitHub repository containing the website.
+2. Select the index.html file.
+3. Click the Edit (pencil) icon.
+4. Update the webpage content, headings, images, and other information.
+5. Click Commit changes.
+
+Step 2: Check and Correct Broken Links
+
+1. Open the deployed website in a browser.
+2. Click all navigation links and buttons.
+3. Check whether images and external links load correctly.
+4. Correct incorrect URLs and missing file paths.
+5. Save the changes and redeploy.
+
+Step 3: Validate HTML and CSS
+
+1. Open the website using browser Developer Tools.
+2. Inspect the HTML and CSS for errors.
+3. Use the W3C HTML Validator to identify HTML errors.
+4. Use the W3C CSS Validator to identify CSS errors.
+5. Correct the errors and upload the updated files.
+
+Step 4: Verify Accessibility
+
+1. Add appropriate alt attributes to images.
+2. Ensure proper heading structure.
+3. Check text and background colour contrast.
+4. Ensure links and buttons have meaningful labels.
+5. Test keyboard navigation.
+
+Step 5: Test Responsive Behaviour
+
+1. Open the website in Chrome.
+2. Open Developer Tools using Inspect.
+3. Enable the device toolbar.
+4. Test the website on mobile, tablet, and desktop screen sizes.
+5. Check images, navigation menus, text, and layout.
+6. Correct alignment and overflow issues using CSS media queries.
+
+Step 6: Update the Deployed Website
+
+1. Commit all corrected files to the GitHub repository.
+2. Open the Actions tab.
+3. Check whether deployment is successful.
+4. Refresh the GitHub Pages website.
+5. Verify that all updates are visible.
+
+Result
+
+Successfully performed website maintenance by updating webpage content, correcting broken links, validating HTML and CSS, checking accessibility, and testing responsive behaviour across different screen sizes.

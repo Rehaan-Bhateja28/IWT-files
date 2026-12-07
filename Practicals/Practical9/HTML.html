@@ -1,0 +1,365 @@
+<header>
+    <h1>CHITKARA UNIVERSITY</h1>
+    <h2>Student Portal</h2>
+    <p>Your Academic Journey Starts Here</p>
+
+    <hr>
+
+    <nav>
+        <a href="#home">Home</a> |
+        <a href="#dashboard">Dashboard</a> |
+        <a href="#profile">My Profile</a> |
+        <a href="#courses">Courses</a> |
+        <a href="#attendance">Attendance</a> |
+        <a href="#registration">Registration</a> |
+        <a href="#feedback">Feedback</a>
+    </nav>
+
+    <hr>
+</header>
+
+<main>
+
+    <section id="home">
+
+        <h2>Welcome to Chitkara University</h2>
+
+        <p>
+            Welcome to your student portal. Access your academic
+            information, manage courses, check attendance and
+            stay updated with university announcements.
+        </p>
+
+        <figure>
+            <img src="utilities/chitkara.jpg" alt="University campus" width="400">
+
+            <figcaption>Chitkara University Campus</figcaption>
+        </figure>
+
+        <button type="button"
+        onclick="alert('Welcome to the Student Portal!')">
+            Explore Portal
+        </button>
+
+    </section>
+
+    <hr>
+
+    <section id="dashboard">
+
+        <h2>Student Dashboard</h2>
+
+        <p>Quick overview of your academic activities.</p>
+
+        <table border="1" cellpadding="10">
+
+            <tr>
+                <th>Category</th>
+                <th>Status</th>
+            </tr>
+
+            <tr>
+                <td>Course Registration</td>
+                <td>Open</td>
+            </tr>
+
+            <tr>
+                <td>Attendance</td>
+                <td>Available</td>
+            </tr>
+
+            <tr>
+                <td>Examinations</td>
+                <td>Upcoming</td>
+            </tr>
+
+            <tr>
+                <td>Library</td>
+                <td>Active</td>
+            </tr>
+
+        </table>
+
+    </section>
+
+    <hr>
+
+    <section id="profile">
+
+        <h2>My Student Profile</h2>
+
+        <p><strong>Name:</strong>Rehaan Bhateja</p>
+        <p><strong>University:</strong> Chitkara University</p>
+        <p><strong>Program:</strong> B.Tech Computer Science Engineering</p>
+        <p><strong>Department:</strong> Computer Science</p>
+        <p><strong>Academic Year:</strong> 2026-2027</p>
+        <p><strong>Semester:</strong> First Semester</p>
+
+        <button type="button"
+        onclick="alert('Profile editing selected!')">
+            Edit Profile
+        </button>
+
+    </section>
+
+    <hr>
+
+    <section id="courses">
+
+        <h2>My Courses</h2>
+
+        <article>
+
+            <h3>Fundamentals of Computer Science</h3>
+
+            <p>
+                Learn computer fundamentals, Linux commands
+                and operating system concepts.
+            </p>
+
+            <button type="button"
+            onclick="alert('FCS course selected!')">
+                View Course
+            </button>
+
+        </article>
+
+        <article>
+
+            <h3>Programming in C</h3>
+
+            <p>
+                Learn programming fundamentals, loops,
+                arrays, functions and structures.
+            </p>
+
+            <button type="button"
+            onclick="alert('C Programming course selected!')">
+                View Course
+            </button>
+
+        </article>
+
+        <article>
+
+            <h3>Introduction to Artificial Intelligence</h3>
+
+            <p>
+                Explore artificial intelligence, machine learning
+                and intelligent systems.
+            </p>
+
+            <button type="button"
+            onclick="alert('AI course selected!')">
+                View Course
+            </button>
+
+        </article>
+
+    </section>
+
+    <hr>
+
+    <section id="attendance">
+
+        <h2>Attendance Overview</h2>
+
+        <table border="1" cellpadding="10">
+
+            <tr>
+                <th>Subject</th>
+                <th>Attendance</th>
+                <th>Status</th>
+            </tr>
+
+            <tr>
+                <td>IWT</td>
+                <td>85%</td>
+                <td>Good</td>
+            </tr>
+
+            <tr>
+                <td>SPC</td>
+                <td>90%</td>
+                <td>Excellent</td>
+            </tr>
+
+            <tr>
+                <td>FCS</td>
+                <td>78%</td>
+                <td>Good</td>
+            </tr>
+
+            <tr>
+                <td>LAC</td>
+                <td>94%</td>
+                <td>Excellent</td>
+            </tr>
+        </table>
+
+    </section>
+
+    <hr>
+
+    <section id="registration">
+
+        <h2>Course Registration</h2>
+
+        <p>Fill in the details below to register for a course.</p>
+
+        <form onsubmit="alert('Registration submitted successfully!'); return false;">
+
+            <label for="name">Student Name:</label><br>
+            <input type="text" id="name" required>
+            <br><br>
+
+            <label for="roll">Roll Number:</label><br>
+            <input type="text" id="roll" required>
+            <br><br>
+
+            <label for="email">University Email:</label><br>
+            <input type="email" id="email" required>
+            <br><br>
+
+            <label for="course">Select Course:</label><br>
+
+            <select id="course" required>
+                <option value="">Select a Course</option>
+                <option>Computer Science Engineering</option>
+                <option>Artificial Intelligence</option>
+                <option>Cyber Security</option>
+                <option>Data Science</option>
+            </select>
+
+            <br><br>
+
+            <label>Study Mode:</label><br>
+
+            <input type="radio" id="regular" name="mode" value="regular" required>
+            <label for="regular">Day-Scholar</label>
+
+            <input type="radio" id="online" name="mode" value="online">
+            <label for="online">Hosteller</label>
+
+            <br><br>
+
+            <input type="checkbox" id="confirm" required>
+            <label for="confirm">
+                I confirm that the information provided is correct.
+            </label>
+
+            <br><br>
+
+            <button type="submit">Submit Registration</button>
+
+            <button type="reset">Reset Form</button>
+
+        </form>
+
+    </section>
+
+    <hr>
+
+    <section id="announcements">
+
+        <h2>Latest Announcements</h2>
+
+        <article>
+            <h3>Examination Updates</h3>
+            <p>Students are advised to check the examination schedule regularly.</p>
+        </article>
+
+        <article>
+            <h3>Library Notice</h3>
+            <p>Library facilities are available for all registered students.</p>
+        </article>
+
+        <article>
+            <h3>Upcoming Events</h3>
+            <p>Stay updated with university events and activities.</p>
+        </article>
+
+    </section>
+
+    <hr>
+
+    <section id="feedback">
+
+        <h2>Student Feedback</h2>
+
+        <p>Share your experience and suggestions with us.</p>
+
+        <form onsubmit="alert('Thank you! Your feedback has been submitted successfully.'); return false;">
+
+            <label for="feedbackname">Your Name:</label><br>
+            <input type="text" id="feedbackname" required>
+            <br><br>
+
+            <label for="rating">Rate Your Experience:</label><br>
+
+            <select id="rating" required>
+                <option value="">Select Rating</option>
+                <option>Excellent</option>
+                <option>Good</option>
+                <option>Average</option>
+                <option>Needs Improvement</option>
+            </select>
+
+            <br><br>
+
+            <label for="message">Your Feedback:</label><br>
+
+            <textarea id="message" rows="5" cols="40"
+            placeholder="Write your feedback here..." required></textarea>
+
+            <br><br>
+
+            <button type="submit">Submit Feedback</button>
+
+            <button type="reset">Clear Form</button>
+
+        </form>
+
+    </section>
+
+    <hr>
+
+    <aside>
+
+        <h2>Help and Support</h2>
+
+        <p>Need assistance? Contact the university support team.</p>
+
+        <p>Email: support@chitkara.edu.in</p>
+
+        <button type="button"
+        onclick="alert('Please contact the university support team for assistance.')">
+            Get Help
+        </button>
+
+    </aside>
+
+</main>
+
+<hr>
+
+<footer>
+
+    <h2>Chitkara University</h2>
+
+    <p>Empowering Students Through Knowledge and Innovation.</p>
+
+    <nav>
+        <a href="#home">Home</a> |
+        <a href="#courses">Courses</a> |
+        <a href="#feedback">Feedback</a>
+    </nav>
+
+    <p>
+        <small>
+            Copyright &copy; 2026 Chitkara University.
+            All Rights Reserved.
+        </small>
+    </p>
+
+</footer>

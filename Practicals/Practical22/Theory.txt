@@ -1,0 +1,57 @@
+Aim: To deploy a tested and optimised static website on GitHub Pages by creating and configuring a repository and uploading the required website files.
+
+Procedure
+
+Step 1: Create a GitHub Repository
+
+1. Visit  GitHub⁠￼ and log in.
+2. Click on New Repository.
+3. Enter the repository name college-website.
+4. Select Public visibility.
+5. Click Create Repository.
+
+Step 2: Upload Website Files
+
+Upload the following files to the repository:
+
+* HTML.html
+* CSS.css
+* Images and other media files.
+
+Click Add file → Upload files, select the files, and click Commit changes.
+
+Step 3: Test and Optimise the Website
+
+1. Open index.html in a browser.
+2. Check all hyperlinks, images, and buttons.
+3. Validate HTML and CSS.
+4. Test responsiveness on mobile, tablet, and desktop.
+5. Compress images and remove unnecessary code.
+6. Check for errors using Browser Developer Tools.
+
+Step 4: Configure GitHub Pages
+
+1. Open the repository’s Settings.
+2. Select Pages from the sidebar.
+3. Under Build and Deployment, select Deploy from a branch.
+4. Select the main branch.
+5. Choose the / (root) folder.
+6. Click Save.
+
+Step 5: Deploy the Website
+
+1. Open the Actions tab.
+2. Check the deployment status.
+3. Wait for the deployment process to complete.
+4. Return to Settings → Pages.
+5. Click Visit Site to view the deployed website.
+
+Expected Output
+
+The website is successfully hosted online and accessible through:
+
+https://username.github.io/college-website/
+
+Result
+
+Successfully created and configured a GitHub repository, uploaded the required website files, tested and optimised the static website, and deployed it using GitHub Pages.

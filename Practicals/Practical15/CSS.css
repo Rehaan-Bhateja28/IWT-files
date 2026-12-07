@@ -1,0 +1,252 @@
+/* Universal Selector */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #222;
+    font-size: 1rem;
+}
+
+/* Header */
+header {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 3vh 2vw;
+}
+
+header h1 {
+    font-size: 4vw;
+    letter-spacing: 3px;
+}
+
+header p {
+    font-size: 1.1rem;
+    margin-top: 0.5em;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    background-color: #1e293b;
+    padding: 1rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* Main Content */
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 2rem auto;
+}
+
+/* Breaking News */
+.breaking {
+    background-color: #dc2626;
+    color: white;
+    padding: 2rem;
+    text-align: center;
+    min-height: 15vh;
+}
+
+.breaking h2 {
+    margin-bottom: 0.5rem;
+}
+
+/* Section Heading */
+.section-title {
+    text-align: center;
+    margin: 2rem 0;
+    font-size: 2rem;
+    color: #172554;
+}
+
+/* News Container */
+.news-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+}
+
+/* News Cards */
+.news-card {
+    background-color: white;
+    width: 45%;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: transform 0.3s;
+}
+
+.news-card:hover {
+    transform: translateY(-5px);
+}
+
+.news-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.content {
+    padding: 1.5rem;
+}
+
+.content span {
+    color: #dc2626;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.content h3 {
+    margin: 0.8rem 0;
+    font-size: 1.4rem;
+}
+
+.content p {
+    color: #555;
+    line-height: 1.6;
+}
+
+.content a {
+    display: inline-block;
+    margin-top: 1rem;
+    color: #1d4ed8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Newsletter */
+.newsletter {
+    background-color: #dbeafe;
+    text-align: center;
+    padding: 3rem 1rem;
+    margin-top: 3rem;
+}
+
+.newsletter h2 {
+    margin-bottom: 0.5rem;
+}
+
+.newsletter form {
+    margin-top: 1rem;
+}
+
+.newsletter input {
+    padding: 0.8rem;
+    width: 40%;
+    max-width: 300px;
+    border: 1px solid #777;
+    border-radius: 5px;
+}
+
+.newsletter button {
+    padding: 0.8rem 1.2rem;
+    background-color: #172554;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+    line-height: 1.8;
+}
+
+/* TABLET BREAKPOINT */
+@media (max-width: 768px) {
+
+    header h1 {
+        font-size: 6vw;
+    }
+
+    .news-card {
+        width: 90%;
+    }
+
+    nav {
+        gap: 1rem;
+    }
+
+    .newsletter input {
+        width: 60%;
+    }
+
+}
+
+/* MOBILE BREAKPOINT */
+@media (max-width: 480px) {
+
+    header h1 {
+        font-size: 8vw;
+    }
+
+    header p {
+        font-size: 0.9rem;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+
+    main {
+        width: 95%;
+    }
+
+    .breaking {
+        padding: 1.5rem 0.8rem;
+    }
+
+    .section-title {
+        font-size: 1.5rem;
+    }
+
+    .news-card {
+        width: 100%;
+    }
+
+    .news-card img {
+        height: 180px;
+    }
+
+    .content h3 {
+        font-size: 1.2rem;
+    }
+
+    .newsletter input {
+        width: 100%;
+        max-width: none;
+    }
+
+    .newsletter button {
+        margin-top: 0.8rem;
+        width: 100%;
+    }
+
+}

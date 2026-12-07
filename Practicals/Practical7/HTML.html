@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+</head>
+<body>
+
+<h1>Student Registration Form</h1>
+
+<hr>
+
+<form>
+
+    <!-- Name -->
+    <label>Full Name:</label>
+    <input type="text" name="name"
+           required minlength="3" maxlength="30"
+           pattern="[A-Za-z ]+"
+           placeholder="Enter your name">
+    <br><br>
+
+    <!-- Email -->
+    <label>Email:</label>
+    <input type="email" name="email" required
+           placeholder="Enter your email">
+    <br><br>
+
+    <!-- Password -->
+    <label>Password:</label>
+    <input type="password" name="password"
+           required minlength="8" maxlength="16">
+    <br><br>
+
+    <!-- Age -->
+    <label>Age:</label>
+    <input type="number" name="age"
+           min="16" max="30" required>
+    <br><br>
+
+    <!-- Phone -->
+    <label>Phone Number:</label>
+    <input type="tel" name="phone"
+           pattern="[0-9]{10}"
+           maxlength="10" required
+           placeholder="10 digit number">
+    <br><br>
+
+    <!-- Gender -->
+    <label>Gender:</label>
+    <input type="radio" name="gender" value="Male" required> Male
+    <input type="radio" name="gender" value="Female"> Female
+    <input type="radio" name="gender" value="Other"> Other
+    <br><br>
+
+    <!-- Hobbies -->
+    <label>Hobbies:</label>
+    <input type="checkbox" name="hobby" value="Sports"> Sports
+    <input type="checkbox" name="hobby" value="Music"> Music
+    <input type="checkbox" name="hobby" value="Reading"> Reading
+    <br><br>
+
+    <!-- Course -->
+    <label>Select Course:</label>
+    <select name="course" required>
+        <option value="">Select Course</option>
+        <option value="CSE">Computer Science</option>
+        <option value="IT">Information Technology</option>
+        <option value="ECE">Electronics</option>
+    </select>
+    <br><br>
+
+    <!-- Address -->
+    <label>Address:</label><br>
+    <textarea name="address" rows="4" cols="30"
+              minlength="10" maxlength="150"
+              required></textarea>
+    <br><br>
+
+    <!-- Date -->
+    <label>Date of Birth:</label>
+    <input type="date" name="dob"
+           min="1990-01-01" max="2010-12-31" required>
+    <br><br>
+
+    <!-- Buttons -->
+    <button type="submit">Register</button>
+    <button type="reset">Reset</button>
+
+</form>
+
+</body>
+</html>

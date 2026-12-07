@@ -1,0 +1,24 @@
+Client–Server Architecture is a network model in which a client requests services or resources from a server. The client is usually a web browser, while the server processes requests and sends the required data back to the client.
+
+HTTP (Hypertext Transfer Protocol) is used for communication between clients and servers. It follows a request-response model, where the client sends an HTTP request and the server returns an HTTP response containing a status code, headers, and data.
+
+Browser Developer Tools, especially the Network tab, help us inspect HTTP requests and responses. We can observe request methods (GET, POST), status codes (200, 404), headers, resource types, and loading times.
+
+This helps us understand how websites communicate with servers and how web pages load in a browser.
+
+With an example:-
+Open a web browser such as Google Chrome, Microsoft Edge or Firefox.
+
+2. Visit https://example.com/.
+
+3. Open Developer Tools (right-click the page and select Inspect, or use the browser's keyboard shortcut).
+
+4. Select the Network tab.
+
+5. Reload the webpage while the Network tab is open.
+
+6. Select the main document request from the list of network requests.
+
+7. Observe the request method, request URL, status code, request headers and response headers.
+
+8. Open the Response or Preview section to view the data returned by the server.
